@@ -1,6 +1,6 @@
 ---
 title: 技术日报 2026-12-16
-date: 2026-12-16 02:49:45
+date: 2026-12-16 17:48:47
 description: 自动抓取掘金关注页并生成的每日技术摘要
 tags:
   - 技术
@@ -9,35 +9,33 @@ tags:
 ---
 > 数据来源：https://juejin.cn/following
 > 参考来源：https://juejin.cn/recommended?sort=newest
-> 生成时间：2026-12-16 02:49:45
+> 生成时间：2026-12-16 17:48:47
 > 抓取方式：使用 JUEJIN_COOKIE 抓取关注页
 
 ## 今日技术主题
-- AI 与智能开发：相关信号 7 条
-- 后端与架构：相关信号 2 条
-- 性能与体验优化：相关信号 1 条
-- Flutter 生态：相关信号 1 条
+- AI 与智能开发：相关信号 6 条
+- Flutter 生态：相关信号 2 条
 
 ## 综合-最新（前10，筛 AI/Flutter）
-- ChatGPT 接入 Atypica，AI 把消费者研究明白了（https://juejin.cn/post/7719433609871015974）
+- 大模型越来越强，我们还需要 Agent 吗？（https://juejin.cn/post/7719776017950670882）
   - 摘要：已打开详情页，但未提取到可靠摘要。
-- AI 协同开发Go中后台：让 AI 调 CLI，别让 AI 手写 CRUD（https://juejin.cn/post/7719433609871261734）
+- 一个人+AI真能做出一款游戏？于是我自己试了下...（https://juejin.cn/post/7719716624635723791）
   - 摘要：已打开详情页，但未提取到可靠摘要。
-- 强！GitHub 7.2万 star 开源神器，一行命令让所有软件都能被AI接管！（https://juejin.cn/post/7719437342503534618）
+- 多 Agent 别互报状态：程序记账后查询 31 秒变 18 毫秒（https://juejin.cn/post/7719725334859497482）
   - 摘要：已打开详情页，但未提取到可靠摘要。
-- 如何为 Agent 编写好用的工具：核心原理与实战拆解（https://juejin.cn/post/7719391659331584000）
+- Flutter—— Future.wait 并发等待多个异步任务（https://juejin.cn/post/7719715292876980258）
   - 摘要：已打开详情页，但未提取到可靠摘要。
-- 没有向量数据库，RAG 还能跑吗？我把检索这一层从 0 拆到生产（https://juejin.cn/post/7719401527128342582）
+- Flutter—— async 与 async* 的区别（https://juejin.cn/post/7719715292876898338）
   - 摘要：已打开详情页，但未提取到可靠摘要。
-- 在 Flutter 里做一个时段选择器，比想象中难（https://juejin.cn/post/7719433322376200230）
+- OpenAI 新模型的视频不是生成的，是它自己写代码做出来的（https://juejin.cn/post/7719706771901284352）
   - 摘要：已打开详情页，但未提取到可靠摘要。
-- Skill 路由优化：Agent 选错 Skill 时，如何用归因驱动 description 自进化（https://juejin.cn/post/7719401527127916598）
+- 面试官问 AI 打字机怎么做，4 种流式写法我全跑了一遍（https://juejin.cn/post/7719686715015970816）
   - 摘要：已打开详情页，但未提取到可靠摘要。
-- 🔥🔥Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出（https://juejin.cn/post/7719415435871109156）
+- 让 UI 看懂你的头：用 AIUI 在眼镜上做一款「越打越强」的飞行射击（https://juejin.cn/post/7719739736210554880）
   - 摘要：已打开详情页，但未提取到可靠摘要。
-- 自从吸上了 ego-lite，我已经放弃 Chrome 了（https://juejin.cn/post/7719444319359451174）
+- Python typing 教程：逐条目、带版本、配误用对照（https://juejin.cn/post/7719780758466215999）
   - 摘要：已打开详情页，但未提取到可靠摘要。
-- 前端接 PSD 与透明 PNG 排障记录：ICC 色域、Alpha 白边与本地拆图（https://juejin.cn/post/7719437342503551002）
+- Python：ParamSpec / TypeAlias / TypeGuard（https://juejin.cn/post/7719736821845753897）
   - 摘要：已打开详情页，但未提取到可靠摘要。
 
 ## 关注补充（未使用且不过旧）
